@@ -1,0 +1,14 @@
+{
+  "name": "random-condorcet",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs"
+  },
+  "devDependencies": {
+    "solc": "0.8.30",
+    "@ethereumjs/vm": "10.2.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
